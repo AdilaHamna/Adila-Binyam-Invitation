@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root {
+  --ivory-base: #FAF7F2;
+  --ivory-light: #FDFBF8;
+  --ivory-warm: #F4EDE4;
+  --blush-soft: #F6E6E5;
+  --blush-petal: #EBD0CE;
+  --gold-champagne: #C5A059;
+  --gold-light: #E2C992;
+  --gold-deep: #9A7534;
+  --ink-primary: #2F2621;
+  --ink-secondary: #5E5047;
+  --ink-muted: #8B7C71;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--ivory-base);
+    color: var(--ink-primary);
+  }
+
+  body {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--ivory-base);
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-sans-luxury {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Champagne Gold Foil Shimmer Text */
+.text-gold-foil {
+  background: linear-gradient(
+    120deg,
+    #9C7838 0%,
+    #C9A45C 28%,
+    #EAD5A3 50%,
+    #B99044 74%,
+    #8E6A2C 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 9s ease-in-out infinite;
+}
+
+@keyframes goldShimmer {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Subtle Cotton Paper Texture Overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Luxury Letterpress Double Gold Frame */
+.letterpress-card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(254, 252, 249, 0.96) 0%, rgba(250, 245, 238, 0.96) 100%);
+  box-shadow:
+    0 24px 60px -22px rgba(90, 68, 42, 0.14),
+    0 6px 20px -8px rgba(197, 160, 89, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Soft Glow Aura */
+.romantic-glow {
+  background: radial-gradient(
+    circle,
+    rgba(244, 224, 221, 0.52) 0%,
+    rgba(226, 201, 146, 0.2) 45%,
+    rgba(250, 247, 242, 0) 75%
+  );
+}
+
+/* Soft Equalizer Bars for Music Player */
+@keyframes eqBounce1 {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+@keyframes eqBounce2 {
+  0%, 100% { transform: scaleY(0.85); }
+  45% { transform: scaleY(0.3); }
+  75% { transform: scaleY(1); }
+}
+@keyframes eqBounce3 {
+  0%, 100% { transform: scaleY(0.45); }
+  35% { transform: scaleY(1); }
+  70% { transform: scaleY(0.25); }
+}
+
+.eq-bar-1 { animation: eqBounce1 1.15s ease-in-out infinite; transform-origin: bottom; }
+.eq-bar-2 { animation: eqBounce2 0.95s ease-in-out infinite; transform-origin: bottom; }
+.eq-bar-3 { animation: eqBounce3 1.25s ease-in-out infinite; transform-origin: bottom; }
+
+/* Gentle Ring Shimmer Pulse */
+@keyframes softSparkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.85) rotate(0deg); }
+  50% { opacity: 0.95; transform: scale(1.15) rotate(18deg); }
+}
+
+.animate-sparkle {
+  animation: softSparkle 4.2s ease-in-out infinite;
+}
+
+/* Subtle Calendar Page Float */
+@keyframes pageBreath {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(0.45deg); }
+}
+
+.animate-page-breath {
+  animation: pageBreath 5.5s ease-in-out infinite;
+}
+
+/* Custom Refined Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #DFC693, #C5A059);
+  border-radius: 9999px;
+  border: 2px solid #FAF7F2;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A9833E;
+}
